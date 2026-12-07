@@ -51,7 +51,7 @@
       "avisadoEn": null
     }
   },
-  "ultimaCorrida": "2026-12-07T22:41:37.834Z",
+  "ultimaCorrida": "2026-12-07T23:42:16.724Z",
   "resumen": [
     {
       "id": "portal",
@@ -75,13 +75,13 @@
       "id": "gestion",
       "titulo": "Juvenilia Gestión (tesorería)",
       "ok": true,
-      "detalle": "OK en 640 ms."
+      "detalle": "OK en 536 ms."
     },
     {
       "id": "chatbot",
       "titulo": "Juvenilia Chatbot (comunicación)",
       "ok": true,
-      "detalle": "OK en 703 ms."
+      "detalle": "OK en 716 ms."
     },
     {
       "id": "pantalla_app",
