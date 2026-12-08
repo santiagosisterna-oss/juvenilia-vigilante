@@ -17,6 +17,7 @@ concurrency:
 
 permissions:
   contents: write           # para guardar estado.json
+  actions: write            # para dejar lanzado el turno siguiente
 
 jobs:
   revisar:
@@ -40,3 +41,13 @@ jobs:
           WA_PHONE_NUMBER_ID: ${{ secrets.WA_PHONE_NUMBER_ID }}
           AVISAR_A: ${{ secrets.AVISAR_A }}
         run: node vigilante.mjs --continuo
+
+      # 08/12/2026: GitHub arrancaba el reloj horario entre 1 y 4 veces por día y
+      # quedaban huecos de hasta 21 h sin vigilar. Cada turno lanza el siguiente al
+      # terminar; el reloj horario queda de respaldo. Si este turno fue reemplazado
+      # por otro (cancelado) no lanza nada: el que lo reemplazó sigue la cadena.
+      - name: Dejar lanzado el turno siguiente
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run "${{ github.workflow }}" --repo "${{ github.repository }}" --ref main
