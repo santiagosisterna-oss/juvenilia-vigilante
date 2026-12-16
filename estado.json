@@ -26,10 +26,9 @@
       "avisadoEn": null
     },
     "pantalla_app": {
-      "ok": false,
-      "desde": "2026-12-16T15:32:00.873Z",
-      "avisadoEn": "2026-12-16T15:32:00.873Z",
-      "detalle": "La pantalla abre pero se ve en blanco: le faltan 1 archivo(s) de código. Casi seguro el portal está sirviendo una copia vieja (ver regla 16 del handoff)."
+      "ok": true,
+      "desde": "2026-12-16T15:35:14.184Z",
+      "avisadoEn": null
     },
     "pantalla_gestion": {
       "ok": true,
@@ -52,7 +51,7 @@
       "avisadoEn": null
     }
   },
-  "ultimaCorrida": "2026-12-16T15:32:00.873Z",
+  "ultimaCorrida": "2026-12-16T15:35:14.184Z",
   "resumen": [
     {
       "id": "portal",
@@ -70,25 +69,25 @@
       "id": "app",
       "titulo": "Juvenilia App (alumnos y familias)",
       "ok": true,
-      "detalle": "OK en 667 ms."
+      "detalle": "OK en 904 ms."
     },
     {
       "id": "gestion",
       "titulo": "Juvenilia Gestión (tesorería)",
       "ok": true,
-      "detalle": "OK en 419 ms."
+      "detalle": "OK en 792 ms."
     },
     {
       "id": "chatbot",
       "titulo": "Juvenilia Chatbot (comunicación)",
       "ok": true,
-      "detalle": "OK en 450 ms."
+      "detalle": "OK en 979 ms."
     },
     {
       "id": "pantalla_app",
       "titulo": "Pantalla de ingreso — App",
-      "ok": false,
-      "detalle": "La pantalla abre pero se ve en blanco: le faltan 1 archivo(s) de código. Casi seguro el portal está sirviendo una copia vieja (ver regla 16 del handoff)."
+      "ok": true,
+      "detalle": "Pantalla completa, 14 archivos OK."
     },
     {
       "id": "pantalla_gestion",
