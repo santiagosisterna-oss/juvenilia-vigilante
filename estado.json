@@ -51,7 +51,7 @@
       "avisadoEn": null
     }
   },
-  "ultimaCorrida": "2026-12-26T09:39:09.111Z",
+  "ultimaCorrida": "2026-12-26T10:39:50.960Z",
   "resumen": [
     {
       "id": "portal",
@@ -69,19 +69,19 @@
       "id": "app",
       "titulo": "Juvenilia App (alumnos y familias)",
       "ok": true,
-      "detalle": "OK en 691 ms."
+      "detalle": "OK en 336 ms."
     },
     {
       "id": "gestion",
       "titulo": "Juvenilia Gestión (tesorería)",
       "ok": true,
-      "detalle": "OK en 495 ms."
+      "detalle": "OK en 122 ms."
     },
     {
       "id": "chatbot",
       "titulo": "Juvenilia Chatbot (comunicación)",
       "ok": true,
-      "detalle": "OK en 706 ms."
+      "detalle": "OK en 151 ms."
     },
     {
       "id": "pantalla_app",
