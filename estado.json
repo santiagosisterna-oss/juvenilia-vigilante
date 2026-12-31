@@ -46,12 +46,13 @@
       "avisadoEn": null
     },
     "whatsapp": {
-      "ok": true,
-      "desde": "2026-11-18T15:46:33.910Z",
-      "avisadoEn": null
+      "ok": false,
+      "desde": "2026-12-31T23:31:50.011Z",
+      "avisadoEn": "2026-12-31T23:31:50.011Z",
+      "detalle": "Meta no responde."
     }
   },
-  "ultimaCorrida": "2026-12-31T22:34:35.481Z",
+  "ultimaCorrida": "2026-12-31T23:31:50.011Z",
   "resumen": [
     {
       "id": "portal",
@@ -69,19 +70,19 @@
       "id": "app",
       "titulo": "Juvenilia App (alumnos y familias)",
       "ok": true,
-      "detalle": "OK en 414 ms."
+      "detalle": "OK en 765 ms."
     },
     {
       "id": "gestion",
       "titulo": "Juvenilia Gestión (tesorería)",
       "ok": true,
-      "detalle": "OK en 208 ms."
+      "detalle": "OK en 217 ms."
     },
     {
       "id": "chatbot",
       "titulo": "Juvenilia Chatbot (comunicación)",
       "ok": true,
-      "detalle": "OK en 249 ms."
+      "detalle": "OK en 252 ms."
     },
     {
       "id": "pantalla_app",
@@ -110,8 +111,8 @@
     {
       "id": "whatsapp",
       "titulo": "WhatsApp del colegio",
-      "ok": true,
-      "detalle": "Reputación GREEN."
+      "ok": false,
+      "detalle": "Meta no responde."
     }
   ]
 }
